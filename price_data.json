@@ -1,0 +1,17 @@
+{
+    "price_data": {
+        "PAXGUSDT": {
+            "symbol": "PAXGUSDT",
+            "price": "4212.81000000"
+        },
+        "USDTBRL": {
+            "symbol": "USDTBRL",
+            "price": "5.44120000"
+        },
+        "EURUSDT": {
+            "symbol": "EURUSDT",
+            "price": "1.16310000"
+        }
+    },
+    "timestamp": 1764965354.3492196
+}
